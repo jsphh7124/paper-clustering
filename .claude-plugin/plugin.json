@@ -1,0 +1,18 @@
+{
+  "name": "paper-clustering",
+  "version": "0.1.0",
+  "description": "SPECTER2 + Leiden clustering for any folder of academic PDFs. Produces a topic map, betweenness-based bridge papers, UMAP visualization, and a markdown report. Optionally validates against SQLite ground truth and Markdown cross-reference markers.",
+  "author": {
+    "name": "Joseph Huang & Anita"
+  },
+  "keywords": [
+    "literature-review",
+    "academic",
+    "embedding",
+    "clustering",
+    "specter2",
+    "umap",
+    "leiden"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+# CPU-only PyTorch (smaller download than CUDA build)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.0
+
+# SPECTER2 stack
+sentence-transformers>=3.0
+transformers>=4.40,<5.0
+adapters>=1.0
+
+# Graph + clustering
+networkx>=3.0
+python-igraph>=0.11
+leidenalg>=0.10
+
+# Dimensionality reduction & metrics
+umap-learn>=0.5
+scikit-learn>=1.3
+
+# PDF extraction
+pdfplumber>=0.10
+
+# Numerics & data
+numpy>=1.24
+pandas>=2.0
+
+# Visualization
+plotly>=5.0

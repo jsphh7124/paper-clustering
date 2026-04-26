@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Test outputs (should never be committed; outputs go to user data folders)
+test_output/
+*_clustering/
+
+# Local environment overrides
+.env
+.env.local
