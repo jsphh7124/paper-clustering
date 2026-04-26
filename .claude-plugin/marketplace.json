@@ -1,0 +1,33 @@
+{
+  "name": "paper-clustering-local",
+  "owner": {
+    "name": "Joseph Huang & Anita"
+  },
+  "metadata": {
+    "description": "Local marketplace for the paper-clustering plugin"
+  },
+  "plugins": [
+    {
+      "name": "paper-clustering",
+      "source": "./",
+      "description": "SPECTER2 + Leiden clustering for any folder of academic PDFs. Topic map, bridge papers, UMAP visualization, and a markdown report. Optionally validates against SQLite ground truth and Markdown cross-reference markers.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Joseph Huang & Anita"
+      },
+      "license": "MIT",
+      "keywords": [
+        "literature-review",
+        "academic",
+        "embedding",
+        "clustering",
+        "specter2",
+        "umap",
+        "leiden"
+      ],
+      "category": "research",
+      "tags": ["academic", "clustering", "literature"],
+      "strict": false
+    }
+  ]
+}
